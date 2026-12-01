@@ -34,7 +34,7 @@ int main() {
     fgets(input, sizeof(input), stdin);
     input[strcspn(input, "\n")] = '\0';
 
-    if (strcmp(input, "u")==0) {
+    if (!strcmp(input, "u")) {
         printf("\nUtils information page\n");
         for (int i = 0; utils[i] != NULL; i++) {
             printf("%s\n", utils[i]);
@@ -43,7 +43,7 @@ int main() {
         fgets(input, sizeof(input), stdin);
         input[strcspn(input, "\n")] = '\0';
 
-        if (strcmp(input, "a")==0) {
+        if (!strcmp(input, "a")) {
             printf("\n"
                 "   Info about addr (AdDr == Add Dir)\n"
                 "--------------- Flags ---------------\n"
@@ -53,7 +53,7 @@ int main() {
                 "called \"Add Dir\"\n"
                 "-------------------------------------\n"
             );
-        } if (strcmp(input, "c")==0) {
+        } else if (!strcmp(input, "c")) {
             printf("\n"
                 "  Info about clear\n"
                 "--------------- Flags ---------------\n"
@@ -62,7 +62,7 @@ int main() {
                 " Clears your shell\n"
                 "-------------------------------------\n"
             );
-        } if (strcmp(input, "C")==0) {
+        } else if (!strcmp(input, "C")) {
             printf("\n"
                 "   Info about cp (Copy)\n"
                 "--------------- Flags ---------------\n"
@@ -71,7 +71,7 @@ int main() {
                 " Copying file. Only file. Not dir\n"
                 "-------------------------------------\n"
             );
-        } if (strcmp(input, "d")==0) {
+        } else if (!strcmp(input, "d")) {
             printf("\n"
                 "   Info about dog\n"
                 "--------------- Flags ---------------\n"
@@ -83,11 +83,11 @@ int main() {
                 col1, col0
             );
         } else printf("Coming soon...\n");
-    } else if (strcmp(input, "c")==0) {
+    } else if (!strcmp(input, "c")) {
         printf(""
             "--------------- Credits ---------------\n"
             " -    Version     -      Beta 2.0    -\n"
-            " -  Hub version   -      Alpha 0.1   -\n"
+            " -  Hub version   -      Alpha 0.2   -\n"
             "---------------------------------------\n"
             " -    NeoriAKM    -  Main developper -\n"
             " -    Utils for   -    Progwilinux   -\n"
