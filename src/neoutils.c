@@ -2,6 +2,11 @@
 #include <string.h>
 #include "../lib/pub.h"
 
+void clear() {
+    printf("\033[3J\033[H\033[2J");
+    fflush(stdout);
+}
+
 int main() {
     char input[256];
 
@@ -22,18 +27,18 @@ int main() {
         NULL
     }; char** utils = utils_list;
 
-    printf("\033[3J\033[H\033[2J");
-    fflush(stdout);
+    clear();
     printf("--------------- Neoutils Hub ---------------\n");
-
+    
     printf(""
         "  (u)tils\n"
         "  (c)redits\n\n"
+        "print letter from the list: "
     );
-    printf("print letter from the list: ");
     fgets(input, sizeof(input), stdin);
     input[strcspn(input, "\n")] = '\0';
 
+    clear();
     if (!strcmp(input, "u")) {
         printf("\nUtils information page\n");
         for (int i = 0; utils[i] != NULL; i++) {
