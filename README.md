@@ -1,17 +1,19 @@
 ![C](https://img.shields.io/badge/C-99-blue)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 ![Last commit](https://img.shields.io/github/last-commit/NeoriAKM/qalam?color=red)
-![License](https://img.shields.io/badge/Last_README_update-22.11.2026-green)
+![License](https://img.shields.io/badge/Last_README_update-03.12.2026-green)
 
 # Neoutils Beta 2.0
 
-Primirive **coreutils**, written on **C**. Contains **14** utils, but large - only 2-4.
+Primirive **coreutils**, written on **C**. Contains **15** utils, but large - only 2-4.
 
 ## Utils
 
 | utilito | input | output |
 |:-------:|:-----:|:------:|
 | lsdr | dirname | files in this dir |
+| addr | dirname | creating a directory |
+| rmdr | - | removing directory, if it empty |
 | dog | filename | file content (lines) |
 | echo | string | outs this string | - |
 | false & true | - | returns true or false |
@@ -22,7 +24,7 @@ Primirive **coreutils**, written on **C**. Contains **14** utils, but large - on
 | strc | filename | count of lines in this file |
 | cp | file & path to copy this file | Copying file |
 | clear | - | clears your shell |
-| neoutils | - | hub |
+| neoutils | - | hub, where you can get some information |
 
 And about flags you can read on lauch program. But if program has no flags, nothing will hapenned.
 

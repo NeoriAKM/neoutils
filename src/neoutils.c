@@ -19,6 +19,7 @@ int main() {
         "(f) false",
         "(l) lsdr",
         "(m) myname",
+        "(r) rmdr",
         "(s) sleep",
         "(S) strc",
         "(t) true",
@@ -86,6 +87,24 @@ int main() {
                 " Output text file content\n"
                 "-------------------------------------\n",
                 col1, col0
+            );
+        } else if (!strcmp(input, "e")) {
+            printf("\n"
+                "   Info about echo\n"
+                "--------------- Flags ---------------\n"
+                " Have no flags yet :/\n"
+                "--------- Basic functional ----------\n"
+                " Prints string or variable\n"
+                "-------------------------------------\n"
+            );
+        } else if (!strcmp(input, "f")) {
+            printf("\n"
+                "   Info about false\n"
+                "--------------- Flags ---------------\n"
+                " Have no flags yet\n"
+                "--------- Basic functional ----------\n"
+                " Returns Bool False value\n"
+                "-------------------------------------\n"
             );
         } else printf("Coming soon...\n");
     } else if (!strcmp(input, "c")) {
