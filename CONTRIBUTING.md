@@ -29,11 +29,13 @@ After, **just write a code**
 
 ## 4. End
 
-Write info about your util, add it to **table** with utils.
+Write info about your util, add it to **table** with utils, and add new `else if` to **Neoutils Hub**.
 
 Next, you need to submit a **pull request** to the official repository and wait for accepting.
 
 If you have any problems, please make Issue in repository
+
+---
 
 **Thank you very much for your interest in contributing to Neoutils. ♥**
 
